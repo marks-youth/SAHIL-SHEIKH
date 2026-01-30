@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login UI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", sans-serif;
+    }
+    
+    body {
+        background: #5a72c8;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .login-container {
+        width: 900px;
+        height: 480px;
+        background: #fff;
+        border-radius: 20px;
+        display: flex;
+        overflow: hidden;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    }
+    
+    .left-panel {
+        width: 45%;
+        background: linear-gradient(to bottom, #0b5ed7, #18c1d6);
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .left-panel img {
+        width: 220px;
+        margin-bottom: 20px;
+    }
+    
+    .left-panel h2 {
+        font-size: 26px;
+        letter-spacing: 1px;
+    }
+    
+    .right-panel {
+        width: 55%;
+        padding: 50px;
+    }
+    
+    .right-panel h2 {
+        text-align: center;
+        margin-bottom: 30px;
+        color: #0b3a8d;
+    }
+    
+    .input-group {
+        display: flex;
+        align-items: center;
+        background: #f1f1f1;
+        margin-bottom: 20px;
+        padding: 12px;
+        border-radius: 6px;
+    }
+    
+    .input-group i {
+        margin-right: 10px;
+        color: #999;
+    }
+    
+    .input-group input {
+        border: none;
+        outline: none;
+        background: none;
+        width: 100%;
+        font-size: 15px;
+    }
+    
+    .login-btn {
+        width: 100%;
+        background: #0b3a8d;
+        color: #fff;
+        border: none;
+        padding: 12px;
+        font-size: 16px;
+        border-radius: 6px;
+        cursor: pointer;
+        margin-top: 10px;
+    }
+    
+    .login-btn:hover {
+        background: #072c6f;
+    }
+    
+    .or-text {
+        text-align: center;
+        margin: 20px 0 10px;
+        color: #777;
+    }
+    
+    .social-icons {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+    }
+    
+    .social-icons i {
+        width: 40px;
+        height: 40px;
+        border: 1px solid #ccc;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        color: #555;
+    }
+    
+    .social-icons i:hover {
+        background: #0b3a8d;
+        color: #fff;
+    }
+    
+    .signup-text {
+        text-align: center;
+        margin-top: 25px;
+        font-size: 14px;
+    }
+    
+    .signup-text a {
+        color: #0b3a8d;
+        text-decoration: none;
+        font-weight: 600;
+    }
+</style>
+
+<body>
+    <div class="login-container">
+        <div class="left-panel">
+            <div class="illustration">
+                <img src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png" alt="Illustration">
+            </div>
+            <h2>WELCOME BACK</h2>
+        </div>
+        <div class="right-panel">
+            <h2>LOGIN</h2>
+
+            <div class="input-group">
+                <i class="fa fa-envelope"></i>
+                <input type="text" placeholder="Username">
+            </div>
+
+            <div class="input-group">
+                <i class="fa fa-lock"></i>
+                <input type="password" placeholder="Password">
+            </div>
+
+            <button class="login-btn">LOGIN</button>
+
+            <p class="or-text">Or Login With</p>
+
+            <div class="social-icons">
+                <i class="fab fa-facebook-f"></i>
+                <i class="fab fa-google"></i>
+                <i class="fab fa-twitter"></i>
+            </div>
+
+            <p class="signup-text">
+                Not Member Yet? <a href="#">Sign In</a>
+            </p>
+        </div>
+    </div>
+
+</body>
+
+</html>
